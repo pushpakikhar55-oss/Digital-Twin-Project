@@ -1,0 +1,8 @@
+[
+  {"factoryId":"F1","item":"Raw Cotton","qty":1200,"unit":"kg","threshold":500},
+  {"factoryId":"F1","item":"Dye Chemicals","qty":80,"unit":"L","threshold":100},
+  {"factoryId":"F2","item":"Iron Ore","qty":900,"unit":"ton","threshold":300},
+  {"factoryId":"F2","item":"Steel Rods (finished)","qty":45,"unit":"ton","threshold":100},
+  {"factoryId":"F3","item":"PCB Boards","qty":500,"unit":"pcs","threshold":200},
+  {"factoryId":"F3","item":"Microchips","qty":60,"unit":"pcs","threshold":150}
+]

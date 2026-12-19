@@ -1,0 +1,6 @@
+[
+  {"factoryId":"F1","batchNo":"B-1042","item":"Cotton Fabric","score":94,"defects":3,"status":"Pass","date":"2026-07-08"},
+  {"factoryId":"F1","batchNo":"B-1039","item":"Cotton Fabric","score":58,"defects":24,"status":"Fail","date":"2026-07-05"},
+  {"factoryId":"F2","batchNo":"B-2077","item":"Steel Rods","score":96,"defects":2,"status":"Pass","date":"2026-07-08"},
+  {"factoryId":"F3","batchNo":"B-3021","item":"PCB Assembly","score":91,"defects":4,"status":"Pass","date":"2026-07-07"}
+]

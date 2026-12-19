@@ -1,0 +1,5 @@
+[
+  { "_id": "F1", "name": "Factory 1 — Textile Unit", "location": "Surat", "capacity": 500 },
+  { "_id": "F2", "name": "Factory 2 — Steel Works", "location": "Jamshedpur", "capacity": 350 },
+  { "_id": "F3", "name": "Factory 3 — Electronics Assembly", "location": "Pune", "capacity": 220 }
+]

@@ -1,0 +1,7 @@
+[
+  {"_id":"E001","name":"Rajesh Sharma","username":"rajesh.sharma","passwordHash":"$2a$10$CHANGE_ME","role":"CEO","factoryId":null,"shift":"—","station":"Head Office","task":"Strategic Oversight","salary":450000,"joinedDate":"2018-03-01","phone":"+91 98100-00001","status":"Active","profileImageUrl":null},
+  {"_id":"E002","name":"Priya Verma","username":"priya.verma","passwordHash":"$2a$10$CHANGE_ME","role":"Manager","factoryId":"F1","shift":"Morning","station":"Factory Floor 1","task":"Production Oversight","salary":180000,"joinedDate":"2019-06-10","phone":"+91 98100-00002","status":"Active","profileImageUrl":null},
+  {"_id":"E005","name":"Sunita Agarwal","username":"sunita.agarwal","passwordHash":"$2a$10$CHANGE_ME","role":"HR","factoryId":null,"shift":"Morning","station":"HR Department","task":"Payroll & Records","salary":160000,"joinedDate":"2019-09-05","phone":"+91 98100-00005","status":"Active","profileImageUrl":null},
+  {"_id":"E006","name":"Vikram Joshi","username":"vikram.joshi","passwordHash":"$2a$10$CHANGE_ME","role":"Quality","factoryId":"F1","shift":"Morning","station":"QC Lab 1","task":"Batch Inspection","salary":120000,"joinedDate":"2021-04-11","phone":"+91 98100-00006","status":"Active","profileImageUrl":null},
+  {"_id":"E008","name":"Rohan Kumar","username":"rohan.kumar","passwordHash":"$2a$10$CHANGE_ME","role":"Worker","factoryId":"F1","shift":"Morning","station":"Weaving Line A","task":"Operate Loom #3","salary":45000,"joinedDate":"2022-01-15","phone":"+91 98100-00008","status":"Active","profileImageUrl":null}
+]

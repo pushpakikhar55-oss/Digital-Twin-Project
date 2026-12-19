@@ -1,0 +1,30 @@
+# ============================================================
+# SETU Backend — Local Configuration Template
+# ============================================================
+# Copy this file to "application.properties" (same folder) and
+# fill in your own values. The real application.properties is
+# git-ignored so nobody accidentally commits real secrets.
+# ============================================================
+
+spring.application.name=setu-backend
+server.port=8080
+
+# ---- MongoDB ----
+# Local example:
+#   spring.data.mongodb.uri=mongodb://localhost:27017/setu
+# Atlas example:
+#   spring.data.mongodb.uri=mongodb+srv://<user>:<password>@<cluster-url>/setu
+spring.data.mongodb.uri=mongodb://localhost:27017/setu
+
+# ---- JWT ----
+# Generate your own long random string for this — never reuse this example.
+setu.jwt.secret=CHANGE_ME_TO_A_LONG_RANDOM_SECRET_KEY
+setu.jwt.expiration-ms=3600000
+
+# ---- AI Assistant (LLM API) ----
+# Fill in whichever provider you use. Never commit the real key.
+setu.ai.api-key=CHANGE_ME
+setu.ai.provider=openai
+
+# ---- CORS ----
+setu.cors.allowed-origin=http://localhost:5173

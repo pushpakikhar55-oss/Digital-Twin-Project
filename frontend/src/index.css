@@ -1,0 +1,14 @@
+/* This file is imported once in main.jsx. These three lines are what
+   activate Tailwind's utility classes (bg-*, p-*, text-*, etc.) across
+   every component in the app — you will not need to create per-page
+   CSS files; styling happens via className="..." directly in JSX. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #14171A;
+  color: #ECEAE4;
+}

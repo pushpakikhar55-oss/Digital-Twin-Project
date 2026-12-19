@@ -1,0 +1,7 @@
+[
+  {"employeeId":"E008","date":"2026-07-14","status":"Present","checkInTime":"09:02","checkOutTime":"17:05"},
+  {"employeeId":"E008","date":"2026-07-15","status":"Present","checkInTime":"08:58","checkOutTime":"17:00"},
+  {"employeeId":"E008","date":"2026-07-16","status":"Absent","checkInTime":null,"checkOutTime":null},
+  {"employeeId":"E002","date":"2026-07-14","status":"Present","checkInTime":"08:45","checkOutTime":"18:00"},
+  {"employeeId":"E002","date":"2026-07-15","status":"Present","checkInTime":"08:50","checkOutTime":"18:10"}
+]

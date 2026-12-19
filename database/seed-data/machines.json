@@ -1,0 +1,5 @@
+[
+  {"factoryId":"F1","name":"Loom #3","status":"Running","lastServiced":"2026-06-01","nextDue":"2026-09-01","downtimeHoursThisMonth":2},
+  {"factoryId":"F2","name":"Furnace Bay 2","status":"Running","lastServiced":"2026-05-15","nextDue":"2026-08-15","downtimeHoursThisMonth":5},
+  {"factoryId":"F3","name":"PCB Assembly Line","status":"Maintenance","lastServiced":"2026-07-10","nextDue":"2026-10-10","downtimeHoursThisMonth":12}
+]

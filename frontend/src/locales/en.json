@@ -1,0 +1,15 @@
+{
+  "appName": "SETU",
+  "login": "Sign In",
+  "username": "Username",
+  "password": "Password",
+  "checkIn": "Check In",
+  "checkOut": "Check Out",
+  "attendance": "Attendance",
+  "inventory": "Inventory",
+  "quality": "Quality Control",
+  "salary": "Salary",
+  "leaves": "Leaves",
+  "settings": "Settings",
+  "signOut": "Sign Out"
+}

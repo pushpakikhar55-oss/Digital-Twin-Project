@@ -1,0 +1,18 @@
+# === Java / Maven (backend) ===
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+backend/src/main/resources/application.properties
+
+# === Node / React (frontend) ===
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.local
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

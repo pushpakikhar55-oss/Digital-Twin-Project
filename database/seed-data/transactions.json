@@ -1,0 +1,6 @@
+[
+  {"date":"2026-07-08","type":"Import","item":"Raw Cotton","qty":400,"unit":"kg","factoryId":"F1","party":"Gujarat Cotton Traders"},
+  {"date":"2026-07-08","type":"Export","item":"Finished Fabric Rolls","qty":120,"unit":"pcs","factoryId":"F1","party":"Raymond Textiles Ltd."},
+  {"date":"2026-07-07","type":"Sale","item":"Steel Rods (finished)","qty":15,"unit":"ton","factoryId":"F2","party":"Mumbai Builders Co."},
+  {"date":"2026-07-06","type":"Export","item":"PCB Boards","qty":200,"unit":"pcs","factoryId":"F3","party":"TechAssemble Ltd."}
+]
